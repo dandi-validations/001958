@@ -1,0 +1,449 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:35:30,579 [    INFO] Validating 311 files
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:35:44,278 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:44,340 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:44,461 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:44,489 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:44,836 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:45,409 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:45,443 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:45,678 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:35:47,465 [    INFO] [1/311] sub-L19/sub-L19_ses-L19-20250930_obj-uppzrt.nwb: 1 issue
+2026-12-26 13:35:47,466 [    INFO] [2/311] sub-L19/sub-L19_ses-L19-20250930_obj-11y15j1.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:47,628 [    INFO] [3/311] sub-L19/sub-L19_ses-L19-20250930_obj-qr2dyh.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:35:48,005 [    INFO] [4/311] sub-L19/sub-L19_ses-L19-20250930_obj-4iw1jo.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:48,740 [    INFO] [5/311] sub-L19/sub-L19_ses-L19-20250930_obj-116yg1d.nwb: 1 issue
+2026-12-26 13:35:48,809 [    INFO] [6/311] sub-L19/sub-L19_ses-L19-20250930_obj-3efx4l.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:35:49,056 [    INFO] [7/311] sub-L19/sub-L19_ses-L19-20250930_obj-1qdmd9h.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:50,010 [    INFO] [8/311] sub-L19/sub-L19_ses-L19-20250930_obj-kzg82z.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:56,038 [    INFO] [9/311] sub-L19/sub-L19_ses-L19-20250930_obj-80twv2.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:57,369 [    INFO] [10/311] sub-L19/sub-L19_ses-L19-20250930_obj-vw5jny.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:57,722 [    INFO] [11/311] sub-L19/sub-L19_ses-L19-20250930_obj-133crrf.nwb: OK
+2026-12-26 13:35:57,767 [    INFO] [12/311] sub-L19/sub-L19_ses-L19-20250930_obj-s612ge.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:58,831 [    INFO] [13/311] sub-L19/sub-L19_ses-L19-20250930_obj-1oomszq.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:59,968 [    INFO] [14/311] sub-L19/sub-L19_ses-L19-20250930_obj-db3d2k.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:00,610 [    INFO] [15/311] sub-L19/sub-L19_ses-L19-20250930_obj-17xi7v7.nwb: 4 issues
+2026-12-26 13:36:00,980 [    INFO] [16/311] sub-L19/sub-L19_ses-L19-20250930_obj-3d0iee.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:03,523 [    INFO] [17/311] sub-L19/sub-L19_ses-L19-20250930_obj-19ffyb5.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:06,065 [    INFO] [18/311] sub-L19/sub-L19_ses-L19-20250930_obj-k9i1lv.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:09,647 [    INFO] [19/311] sub-L19/sub-L19_ses-L19-20250930_obj-1lnmb10.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:11,402 [    INFO] [20/311] sub-L19/sub-L19_ses-L19-20250930_obj-14q8up4.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:11,589 [    INFO] [21/311] sub-L19/sub-L19_ses-L19-20250930_obj-a15qqg.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:11,818 [    INFO] [22/311] sub-L19/sub-L19_ses-L19-20250930_obj-16j8c1f.nwb: 1 issue
+2026-12-26 13:36:11,925 [    INFO] [23/311] sub-L19/sub-L19_ses-L19-20250930_obj-3etdaz.nwb: 1 issue
+2026-12-26 13:36:12,015 [    INFO] [24/311] sub-L19/sub-L19_ses-L19-20250930_obj-rd4a9b.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:15,082 [    INFO] [25/311] sub-L19/sub-L19_ses-L19-20250930_obj-mbat47.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:17,671 [    INFO] [26/311] sub-L19/sub-L19_ses-L19-20250930_obj-6swnkz.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:20,689 [    INFO] [27/311] sub-L19/sub-L19_ses-L19-20250930_obj-zr05yp.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:20,973 [    INFO] [28/311] sub-L19/sub-L19_ses-L19-20250930_obj-4ra05e.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:21,479 [    INFO] [29/311] sub-L19/sub-L19_ses-L19-20250930_obj-8n3ta6.nwb: 1 issue
+2026-12-26 13:36:21,530 [    INFO] [30/311] sub-L19/sub-L19_ses-L19-20250930_obj-lq9j0v.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:21,714 [    INFO] [31/311] sub-L19/sub-L19_ses-L19-20250930_obj-1tbfy5d.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:22,562 [    INFO] [32/311] sub-L19/sub-L19_ses-L19-20250930_obj-mgqba9.nwb: OK
+2026-12-26 13:39:08,789 [    INFO] [33/311] sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image.nwb: failed
+2026-12-26 13:39:08,855 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.35.28Z-3849.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

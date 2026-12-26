@@ -1,0 +1,830 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-26T13:35:24+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-26T13:35:24+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001958 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001958 --output ./derivatives bash './code/run.sh' '.' '001958' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001958/draft/dandiset.yaml?versionId=BFPq.CEbLCiz7Iq9THq2XcygjieadsqU'"...
+2026-12-26T13:35:24+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001958 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/2c0c0061-a168-4eef-b3f2-01e101232876_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/2ac2154c-4c9a-456f-8d8c-47038c2664ea_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/201efdd9-47e1-485e-b3a1-34e73da3788a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/11281ce9-036c-42f5-a941-99370cf0569b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/3f05499a-ee0b-4e09-ab24-90d7216173c9_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/34198fb8-9682-415d-a251-66e624ffda25_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/bd7911a2-64b1-49e3-a861-709dd2984580_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/e5badd52-81ca-4d9c-b786-1d52e216f90a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image/e8eddf06-e7a6-4eed-9cd2-a84c2f6f2664_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-13mvgqa.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-148bshp.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-14a76vl.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-159s9k0.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-16tlrmi.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-15tqe2h.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1707xzh.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-17tiv10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-18436vq.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-19y5amw.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1c46vh0.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1ar4e5p.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1fh4ge8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1d9uhyb.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1fsguzb.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1g868lx.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1gv1jkh.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1gyxetw.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1h5hwyi.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1hl6zp6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1j6w20e.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1kemxrh.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1kfv3fo.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1ktn6j5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1odt0e5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1pw51x0.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1r3g7p5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1u46me2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1urckiv.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1uuv0jj.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1wgq3g2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1wk6pu3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-2uvxte.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-1yub50s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-4ayz1i.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-59kmdk.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-5qfmgo.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-72f0bk.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-6rxivm.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-7xdfl.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-8owga9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-902ptw.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-aay74r.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-afw6mm.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-aw5qba.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-bo9k28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-dvpbf3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-fb5uin.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-fogfzw.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-g7ne9e.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-i06y18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-jeux5r.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-mm29ix.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-jlziec.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-o0xj3m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-re567h.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-s12d6p.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-tvrq6n.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-uau27y.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-udz4mc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-vf6xhd.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-x13f35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-ya8ebr.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-ylkyzr.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_obj-zq73e3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/08d040e3-80e9-4357-b112-125e47107a83_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/09f9d151-95cc-4f52-8927-79f09f9947b1_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/0c6a28e5-f4fe-41d4-87de-0e5bd0cea0c9_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/24f49d60-eb46-4bc0-8006-63be54e24761_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/7b0e7cec-88f7-49bd-9beb-cb738784dd9b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/456ba434-a91c-410c-b2f7-8977dfa0c28a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/e9b17b02-4815-4543-9e0a-72ca503cea4e_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/8dc1f141-ddb1-4618-b0e3-e92bbc013184_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/9c222c0b-7c99-4a8c-9748-d869d9c68a26_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/ea8e4a01-cb79-4ed3-8d3e-bd929bfb3916_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image/f1d8a2fd-a3c0-410d-a02d-6f63da56d1f9_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-12dh1in.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1326xm6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-113g8yd.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-13z1ih7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-15drg1h.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1630u7j.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-17qoa2h.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-18qii9y.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-19ryhrr.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-19z6u5r.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1a3jgvl.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1af3woh.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1a3xbqx.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1btnc7m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1da106d.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1gww4q9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1glzx3x.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1f1kv4z.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1h2os7w.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1js6b1u.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1jf3xkn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1jnd22t.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1k7kaif.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1mu3426.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1nl0y5e.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1mzah9r.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1nwn548.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1rbhueh.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1rcif0w.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1s050ez.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1oq661u.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1trikmv.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1wkygje.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1vhqu5m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1u75wvc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1xi0r5y.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1y80k14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-1xnb3rz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-24stu4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-2m1q6y.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-51gik9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-73zfr8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-8mtdam.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-amwmwu.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-91t15l.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-c9ocvf.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-d9y97l.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-ff3wr7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-dz13xr.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-flu3q4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-gofchq.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-gwvw0c.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-j17l5k.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-j371wf.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-l82yge.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-m3yf7a.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-pm6gdp.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-p0l04e.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-r00ygv.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-rq5x0v.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-ss6j0k.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-rsrxiv.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/1268b416-abca-45f6-8fe7-fb9041244d6a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-sfl589.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/3db9870d-aa64-4bcd-ad2b-effe1df3db82_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/5fb8ac0c-bc5f-4f97-8561-2feb139b0609_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/60cbda34-04e4-46c2-890d-c0a32c82a1b2_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-zwd8y.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_obj-t3guwh.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/63bc7d40-4f0d-4576-ba65-0499db850486_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/6485afd0-1232-4c9c-b350-b1c5b4a3aa7a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/6d690dfd-8776-4d50-8ff5-6a76d9374d93_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/75f86e2b-7c2b-499a-bc4c-e86d1414cc3b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/a81f7ce6-a280-4c41-8986-d0ab8538568a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/bb861a4f-230a-4dac-9e46-15ab9ff37a90_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/e524242b-43d8-430a-87f3-86f51a9793de_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/f83d9c43-40b2-4fd4-9cca-2a836e140c2f_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/fa79863b-f913-4274-965b-67bcec208795_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/ced0fc06-fb3b-43d9-b29d-2cbb251268e4_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image/fb1a77e4-c276-46d2-8f92-9240eccf350c_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-123tu98.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-11ojv54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-13b9k0.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-12z0ok2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-13k836m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-17hpkqm.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-13pcuo8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-17qlrpo.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-188entw.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1bv4ph0.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-19s06uc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1d6i500.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1eazf7n.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1e67vcg.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1flu6x8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1hf8a6b.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1iot5ey.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1i38wft.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1ibh2zd.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1lswhzl.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1m5x9qx.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1lxz4j7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1mv81hy.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1ocpq46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1plt151.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1s5ognu.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1rd4cza.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1rdzyk6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1sa9e2t.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1udjerv.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1ygegcl.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1ygp55q.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-2cz4en.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1yid3jg.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-2chhhj.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-1z5xkg.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-4fsenu.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-61x7sf.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-5i9lkt.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-59anrq.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-7qeivp.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-8xs0i6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-92owga.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-7zt0wo.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-e88xts.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-dmc4lu.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-dqd23o.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-fkwubu.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-glg2s8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-howhu4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-ied5ot.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-i72vzz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-j911li.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-lixch9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-ktdfj3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-ns7stz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-l4gpz4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-rnmnhr.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-r5vpus.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-sg0v6h.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-rv2jhm.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-ul3sus.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-uhun17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-whuehl.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-vnjwxx.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/1791081e-96e4-4e10-adfa-5b0a1f61ac55_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_obj-yyovoj.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/339e1bca-bf80-487e-b1e2-2114b095d2d9_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/69686f22-f2df-495a-ad65-e3d6f135e947_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/7784a1c8-96d2-485d-b860-f52fb556aace_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/7e186184-bdd9-4258-a924-41c82036179f_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/c0b18f1b-4989-44e2-bb13-2db160f4b4a0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/d8428bef-afd6-48e5-8ab1-41d3a24438ec_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/e63717fc-ce6d-44fe-a3e1-f2081d8d6e23_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/e549af01-5f0a-4bdf-b694-92367b5e9e3f_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/e7410eb7-433d-47a2-93f0-18b1dac194a5_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image/f2f35edf-d350-4c48-a333-7ed43b5c06a8_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-11y15j1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-133crrf.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-116yg1d.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-14q8up4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-16j8c1f.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-152jc52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-172ke8o.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-17aom2e.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-17f2ncg.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-19ffyb5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-17xi7v7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1c0y3uk.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1a5rqf0.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1jcreuv.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1kixdqs.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1lnmb10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1jzjux9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1m1bgo0.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1oomszq.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1psvbmc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1n5tb7r.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1qb5yvr.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1qlbxjd.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1qdmd9h.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1tbfy5d.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1tw9028.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1tycnne.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-1y25oj8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-3d0iee.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-3efx4l.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-3etdaz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-3fmbei.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-41mv0n.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-4iw1jo.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-4ra05e.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-6swnkz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-69xll1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-77mr6c.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-80twv2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-8n3ta6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-89nl58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-8tl1mu.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-9j3mbe.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-a15qqg.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-bgecdg.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-dnku0g.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-db3d2k.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-k9i1lv.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-jfu0ev.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-lq9j0v.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-kzg82z.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-mbat47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-mgqba9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-mtmu2a.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-p5e2ti.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-rb75hc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-qr2dyh.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-rd4a9b.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-s612ge.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-uppzrt.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-vw5jny.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-w15keb.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-xlxc8f.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-z44wmw.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_obj-zr05yp.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L12/sub-L12_ses-L12-20240421_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L14/sub-L14_ses-L14-20240611_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001958/sub-L15/sub-L15_ses-L15-20241121_behavior+ecephys+image.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 311)
+Registered 311 of 311 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001958 (--missing-file-content=stream, -J 8) ===
+2026-12-26 13:35:30,579 [    INFO] Validating 311 files
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:35:44,278 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:44,340 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:44,461 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:44,489 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:44,836 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:45,409 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:45,443 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:45,678 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:35:47,465 [    INFO] [1/311] sub-L19/sub-L19_ses-L19-20250930_obj-uppzrt.nwb: 1 issue
+2026-12-26 13:35:47,466 [    INFO] [2/311] sub-L19/sub-L19_ses-L19-20250930_obj-11y15j1.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:47,628 [    INFO] [3/311] sub-L19/sub-L19_ses-L19-20250930_obj-qr2dyh.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:35:48,005 [    INFO] [4/311] sub-L19/sub-L19_ses-L19-20250930_obj-4iw1jo.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:48,740 [    INFO] [5/311] sub-L19/sub-L19_ses-L19-20250930_obj-116yg1d.nwb: 1 issue
+2026-12-26 13:35:48,809 [    INFO] [6/311] sub-L19/sub-L19_ses-L19-20250930_obj-3efx4l.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:35:49,056 [    INFO] [7/311] sub-L19/sub-L19_ses-L19-20250930_obj-1qdmd9h.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:50,010 [    INFO] [8/311] sub-L19/sub-L19_ses-L19-20250930_obj-kzg82z.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:56,038 [    INFO] [9/311] sub-L19/sub-L19_ses-L19-20250930_obj-80twv2.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:57,369 [    INFO] [10/311] sub-L19/sub-L19_ses-L19-20250930_obj-vw5jny.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:57,722 [    INFO] [11/311] sub-L19/sub-L19_ses-L19-20250930_obj-133crrf.nwb: OK
+2026-12-26 13:35:57,767 [    INFO] [12/311] sub-L19/sub-L19_ses-L19-20250930_obj-s612ge.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:58,831 [    INFO] [13/311] sub-L19/sub-L19_ses-L19-20250930_obj-1oomszq.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:35:59,968 [    INFO] [14/311] sub-L19/sub-L19_ses-L19-20250930_obj-db3d2k.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:00,610 [    INFO] [15/311] sub-L19/sub-L19_ses-L19-20250930_obj-17xi7v7.nwb: 4 issues
+2026-12-26 13:36:00,980 [    INFO] [16/311] sub-L19/sub-L19_ses-L19-20250930_obj-3d0iee.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:03,523 [    INFO] [17/311] sub-L19/sub-L19_ses-L19-20250930_obj-19ffyb5.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:06,065 [    INFO] [18/311] sub-L19/sub-L19_ses-L19-20250930_obj-k9i1lv.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:09,647 [    INFO] [19/311] sub-L19/sub-L19_ses-L19-20250930_obj-1lnmb10.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:11,402 [    INFO] [20/311] sub-L19/sub-L19_ses-L19-20250930_obj-14q8up4.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:11,589 [    INFO] [21/311] sub-L19/sub-L19_ses-L19-20250930_obj-a15qqg.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:11,818 [    INFO] [22/311] sub-L19/sub-L19_ses-L19-20250930_obj-16j8c1f.nwb: 1 issue
+2026-12-26 13:36:11,925 [    INFO] [23/311] sub-L19/sub-L19_ses-L19-20250930_obj-3etdaz.nwb: 1 issue
+2026-12-26 13:36:12,015 [    INFO] [24/311] sub-L19/sub-L19_ses-L19-20250930_obj-rd4a9b.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:15,082 [    INFO] [25/311] sub-L19/sub-L19_ses-L19-20250930_obj-mbat47.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:17,671 [    INFO] [26/311] sub-L19/sub-L19_ses-L19-20250930_obj-6swnkz.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:20,689 [    INFO] [27/311] sub-L19/sub-L19_ses-L19-20250930_obj-zr05yp.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-26 13:36:20,973 [    INFO] [28/311] sub-L19/sub-L19_ses-L19-20250930_obj-4ra05e.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:21,479 [    INFO] [29/311] sub-L19/sub-L19_ses-L19-20250930_obj-8n3ta6.nwb: 1 issue
+2026-12-26 13:36:21,530 [    INFO] [30/311] sub-L19/sub-L19_ses-L19-20250930_obj-lq9j0v.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:21,714 [    INFO] [31/311] sub-L19/sub-L19_ses-L19-20250930_obj-1tbfy5d.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:632: UserWarning: Schema conflict(s) detected in namespace 'ndx-optogenetics': 
+ ndx-optogenetics defines ExcitationSource.model as a link to ExcitationSourceModel while the core schema defines it as a link to DeviceModel. ExcitationSourceModel is not a subtype of DeviceModel. 
+ndx-optogenetics defines OpticalFiber.model as a link to OpticalFiberModel while the core schema defines it as a link to DeviceModel. OpticalFiberModel is not a subtype of DeviceModel.  
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1749: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "Manta G-158C" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-26 13:36:22,562 [    INFO] [32/311] sub-L19/sub-L19_ses-L19-20250930_obj-mgqba9.nwb: OK
+2026-12-26 13:39:08,789 [    INFO] [33/311] sub-L19/sub-L19_ses-L19-20250930_behavior+ecephys+image.nwb: failed
+2026-12-26 13:39:08,855 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.35.28Z-3849.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+dandi validate exited with 1
+[INFO] == Command exit (modification check follows) ===== 
+run(error): /home/runner/work/001958/001958/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+action summary:
+  get (notneeded: 5)
+  run (error: 1)
+2026-12-26T13:39:14+0000 [INFO    ] con-duct: Summary:
+Exit Code: 1
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001958 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001958 --output ./derivatives bash './code/run.sh' '.' '001958' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001958/draft/dandiset.yaml?versionId=BFPq.CEbLCiz7Iq9THq2XcygjieadsqU'
+Log files location: ./logs/duct_
+Wall Clock Time: 230.321 sec
+Memory Peak Usage (RSS): 12.3 GB
+Memory Average Usage (RSS): 5.0 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 72.7 GB
+Memory Peak Percentage: 72.60%
+Memory Average Percentage: 28.96%
+CPU Peak Usage: 473.80%
+Average CPU Usage: 173.37%
+
+The run needed more than the 13.6 GiB of memory it may hold, so the kernel stopped 1 of its processes.
